@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7FB"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Heading -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Safety Tips"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#172B4D"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Stay alert, stay confident, stay safe."
+            android:textSize="14sp"
+            android:textColor="#68758A"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Personal Safety -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Personal Safety"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#2457A7"
+            android:layout_marginTop="30dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Stay aware of your surroundings.&#10;&#10;• Keep emergency contacts saved on your phone.&#10;&#10;• Avoid sharing personal information with strangers.&#10;&#10;• Trust your instincts if a situation feels unsafe.&#10;&#10;• Keep your phone charged."
+            android:textSize="15sp"
+            android:textColor="#172B4D"
+            android:padding="15dp"
+            android:background="#FFFFFF"
+            android:layout_marginTop="12dp"/>
+
+        <!-- Travel Safety -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Travel Safety"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#2457A7"
+            android:layout_marginTop="25dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Prefer well-lit and busy routes.&#10;&#10;• Share your journey details with someone you trust.&#10;&#10;• Check vehicle details before boarding a cab.&#10;&#10;• Avoid isolated places at night when possible.&#10;&#10;• Keep your phone accessible during travel."
+            android:textSize="15sp"
+            android:textColor="#172B4D"
+            android:padding="15dp"
+            android:background="#FFFFFF"
+            android:layout_marginTop="12dp"/>
+
+        <!-- Online Safety -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Online Safety"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#2457A7"
+            android:layout_marginTop="25dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Never share your passwords or OTPs.&#10;&#10;• Avoid sharing your live location publicly.&#10;&#10;• Use strong passwords for your accounts.&#10;&#10;• Do not open suspicious links.&#10;&#10;• Block and report online harassment."
+            android:textSize="15sp"
+            android:textColor="#172B4D"
+            android:padding="15dp"
+            android:background="#FFFFFF"
+            android:layout_marginTop="12dp"/>
+
+        <!-- Emergency Precautions -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Emergency Precautions"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#2457A7"
+            android:layout_marginTop="25dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Move towards a safe and public place.&#10;&#10;• Contact someone you trust.&#10;&#10;• Use the SafeRoute SOS feature when needed.&#10;&#10;• Call emergency services for immediate assistance.&#10;&#10;• Share your location with trusted people."
+            android:textSize="15sp"
+            android:textColor="#172B4D"
+            android:padding="15dp"
+            android:background="#FFFFFF"
+            android:layout_marginTop="12dp"/>
+
+        <!-- Helpline Numbers -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Emergency Helpline Numbers"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#E53935"
+            android:layout_marginTop="30dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Emergency Services - 112&#10;Women Helpline - 181&#10;Child Helpline - 1098&#10;Cyber Crime Helpline - 1930"
+            android:textSize="16sp"
+            android:textColor="#172B4D"
+            android:padding="15dp"
+            android:background="#FFFFFF"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/btn112"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Call Emergency Helpline 112"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#E53935"
+            android:layout_marginTop="15dp"/>
+
+        <Button
+            android:id="@+id/btn181"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Call Women Helpline 181"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#2457A7"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Footer -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SafeRoute - Your Safety, Our Priority"
+            android:textSize="14sp"
+            android:textColor="#68758A"
+            android:layout_gravity="center"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

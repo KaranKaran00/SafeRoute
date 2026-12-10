@@ -1,0 +1,98 @@
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7FB"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SafeRoute"
+            android:textColor="#172B4D"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:layout_marginTop="30dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Your Safety, Our Priority"
+            android:textColor="#68758A"
+            android:textSize="16sp"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Are You Feeling Unsafe?"
+            android:textColor="#172B4D"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="45dp"/>
+
+        <Button
+            android:id="@+id/btnSOS"
+            android:layout_width="190dp"
+            android:layout_height="190dp"
+            android:text="SOS"
+            android:textSize="36sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#E53935"
+            android:layout_marginTop="25dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Press SOS for emergency assistance"
+            android:textColor="#68758A"
+            android:textSize="13sp"
+            android:layout_marginTop="15dp"/>
+
+        <Button
+            android:id="@+id/btnContacts"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Emergency Contacts"
+            android:textSize="16sp"
+            android:layout_marginTop="35dp"
+            android:backgroundTint="#2457A7"/>
+
+        <Button
+            android:id="@+id/btnLocation"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Share My Location"
+            android:textSize="16sp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#2457A7"/>
+
+        <Button
+            android:id="@+id/btnTips"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Safety Tips"
+            android:textSize="16sp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#2457A7"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Stay Alert • Stay Safe"
+            android:textColor="#68758A"
+            android:textSize="14sp"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
